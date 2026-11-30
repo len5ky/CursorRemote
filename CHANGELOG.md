@@ -6,6 +6,11 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 
 ## [Unreleased]
 
+## [0.1.53] - 2026-11-30
+
+### Changed
+- **CursorRemote no longer works with current Cursor, and the README now says so at the top.** Recent Cursor builds (confirmed on 3.32.23, first reported on 3.32.10 in [#60](https://github.com/len5ky/CursorRemote/issues/60)) quit at startup when launched with `--remote-debugging-port`, the switch CursorRemote connects through. Unless Cursor reverts the change, the project is discontinued. This release changes no code: it exists so the notice reaches the extension listing.
+
 ## [0.1.52] - 2026-07-12
 
 ### Fixed
