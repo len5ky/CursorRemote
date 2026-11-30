@@ -1,5 +1,11 @@
 # CursorRemote
 
+> **⚠️ CursorRemote no longer works with current Cursor.**
+>
+> Recent Cursor builds (confirmed on 3.32.23, first reported on 3.32.10 in [#60](https://github.com/len5ky/CursorRemote/issues/60)) quit at startup when launched with `--remote-debugging-port`, the switch CursorRemote connects through. The only ways around it are downgrading Cursor or patching its executable, and we won't ask you to do either. Unless Cursor reverts the change, the project is discontinued. Bought a license recently? Email support@cursor-remote.com for a refund.
+>
+> For what we build next, follow [len5ky on GitHub](https://github.com/len5ky) and check [len5ky.com](https://len5ky.com).
+
 Remote control for your local Cursor AI agent — monitor sessions, approve steps, inspect full plans, and send tasks from your phone, tablet, or another computer's browser, or via Telegram, while Cursor runs on your machine.
 
 <div align="center">
